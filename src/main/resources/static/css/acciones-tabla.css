@@ -1,0 +1,51 @@
+.table-action-column {
+    min-width: 190px;
+}
+
+.table th,
+.table td {
+    text-align: left;
+    vertical-align: middle;
+}
+
+.table-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.table-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    min-height: 2rem;
+    padding: 0.25rem 0.5rem;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+.table-actions .btn i {
+    display: block;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+@media (max-width: 575.98px) {
+    .table-actions .btn {
+        flex: 1 1 100%;
+    }
+}
+
+.employee-list-actions {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0.5rem;
+}
+
+.employee-list-actions .btn {
+    flex: 0 0 auto;
+    width: 100%;
+}

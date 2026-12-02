@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Gerencia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" th:href="@{/css/paneladministrador.css}">
+</head>
+<body class="dashboard-body">
+<!-- Navbar superior -->
+<div id="navbar-container"></div>
+<script th:src="@{/js/administrador/navbaradmin.js}"></script>
+
+<!-- Contenido -->
+<main class="container dashboard-view">
+  <header class="dashboard-heading text-center">
+    <h1>Panel de Gerencia</h1>
+    <p>Resumen general del sistema</p>
+  </header>
+
+  <section class="row g-4 dashboard-cards">
+    <div class="col-12 col-sm-6 col-xl-4">
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon"><i class="bi bi-person-badge-fill" aria-hidden="true"></i></div>
+        <span class="dashboard-stat-divider" aria-hidden="true"></span>
+        <div class="dashboard-stat-content">
+          <h2>Empleados</h2>
+          <p>Registrados</p>
+          <strong class="dashboard-stat-value" th:text="${totalEmpleados}">0</strong>
+        </div>
+      </article>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-4">
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon"><i class="bi bi-bag-dash-fill" aria-hidden="true"></i></div>
+        <span class="dashboard-stat-divider" aria-hidden="true"></span>
+        <div class="dashboard-stat-content">
+          <h2>Productos</h2>
+          <p>En inventario</p>
+          <strong class="dashboard-stat-value" th:text="${totalProductos}">0</strong>
+        </div>
+      </article>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-4">
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon"><i class="bi bi-people-fill" aria-hidden="true"></i></div>
+        <span class="dashboard-stat-divider" aria-hidden="true"></span>
+        <div class="dashboard-stat-content">
+          <h2>Clientes</h2>
+          <p>Registrados</p>
+          <strong class="dashboard-stat-value" th:text="${totalClientes}">0</strong>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  function toggleSidebar() {
+    const sidebar = document.getElementById('sidebar');
+    sidebar.classList.toggle('d-none');
+  }
+</script>
+  <script src="/js/panelgeneral.js"></script>
+</body>
+</html>
